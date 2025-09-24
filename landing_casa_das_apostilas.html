@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Casa das Apostilas — Mais de 10.000 apostilas e livros grátis</title>
+  <meta name="description" content="Acesso ilimitado a mais de 10.000 apostilas para concursos e livros grátis. Entre no nosso canal do Telegram e comece a baixar hoje mesmo." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fff9eb; /* fundo claro com tom amarelo suave */
+      --accent:#0b63a6; /* azul principal */
+      --accent-2:#f6a400; /* laranja/cta */
+      --muted:#5b5b5b;
+      --card:#ffffff;
+      --radius:16px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0b2940;line-height:1.45}
+    .container{max-width:980px;margin:48px auto;padding:28px}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo-blob{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#066699);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px;box-shadow:0 6px 20px rgba(11,99,166,0.18)}
+    h1{font-size:34px;margin:6px 0 8px}
+    p.lead{font-size:18px;color:var(--muted);margin:0 0 18px}
+
+    .cta-card{background:var(--card);padding:20px;border-radius:var(--radius);box-shadow:0 8px 30px rgba(11,99,166,0.06);display:flex;flex-direction:column;align-items:stretch}
+    .big-cta{display:flex;flex-direction:column;gap:12px}
+    .big-cta .count{font-size:28px;font-weight:700;color:var(--accent)}
+    .btn{display:inline-block;padding:14px 18px;border-radius:12px;text-decoration:none;font-weight:700;text-align:center}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#0a85d1);color:#fff}
+    .btn-telegram{background:linear-gradient(90deg,var(--accent-2),#ffb24a);color:#08233a}
+
+    .features{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+    .feature{background:rgba(255,255,255,0.6);padding:12px 14px;border-radius:10px;font-weight:600;color:var(--muted)}
+
+    .hero-right{display:flex;flex-direction:column;gap:12px}
+    .card-visual{background:linear-gradient(180deg,#ffffff,#fffef6);padding:18px;border-radius:12px;border:1px solid rgba(11,99,166,0.06)}
+    .book-list{display:flex;flex-direction:column;gap:8px}
+    .book{display:flex;align-items:center;gap:12px}
+    .book .dot{width:10px;height:10px;border-radius:50%;background:var(--accent-2)}
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* responsive */
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr;}
+      .hero-right{order:-1}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="brand">
+      <div class="logo-blob" aria-hidden>CA</div>
+      <div>
+        <div style="font-size:13px;color:var(--muted);font-weight:600">Casa das Apostilas</div>
+        <div style="font-weight:700;color:var(--accent);font-size:12px">Acesso ilimitado • +10.000 apostilas</div>
+      </div>
+    </header>
+
+    <main class="hero" role="main">
+      <section>
+        <h1>Mais de <strong>10.000 apostilas</strong> para concursos e livros grátis</h1>
+        <p class="lead">Na Casa das Apostilas você tem acesso ilimitado a materiais atualizados, organizados por matéria e concurso — tudo em um só lugar para acelerar sua preparação.</p>
+
+        <div class="features" aria-hidden>
+          <div class="feature">Conteúdo atualizado</div>
+          <div class="feature">Organizado por matéria</div>
+          <div class="feature">Download rápido</div>
+          <div class="feature">Totalmente gratuito</div>
+        </div>
+
+        <div style="margin-top:22px">
+          <div class="cta-card">
+            <div class="big-cta">
+              <div class="count">Acesso ilimitado • +10.000 apostilas</div>
+              <div style="font-size:14px;color:var(--muted)">Entre no nosso canal exclusivo do Telegram e comece a baixar agora mesmo.</div>
+              <div style="display:flex;gap:10px;margin-top:10px;flex-wrap:wrap">
+                <a class="btn btn-telegram" href="https://t.me/+zrW0b-6KOdNkOTEx" target="_blank" rel="noopener noreferrer" aria-label="Entrar no canal da Casa das Apostilas no Telegram">👉 Entre no Telegram</a>
+                <a class="btn btn-primary" href="#como-funciona" aria-label="Saiba como funciona">Como funciona</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer>
+          © <span id="year"></span> Casa das Apostilas — Conteúdo gratuito para seus estudos.
+        </footer>
+      </section>
+
+      <aside class="hero-right">
+        <div class="card-visual">
+          <h3 style="margin:0 0 8px">Destaques</h3>
+          <div class="book-list">
+            <div class="book"><span class="dot" aria-hidden></span><div><strong>Apostila - Direito Administrativo</strong><div style="font-size:12px;color:var(--muted)">Completa e atualizada</div></div></div>
+            <div class="book"><span class="dot" aria-hidden></span><div><strong>Apostila - Legislação</strong><div style="font-size:12px;color:var(--muted)">Resumos e exercícios</div></div></div>
+            <div class="book"><span class="dot" aria-hidden></span><div><strong>Guia de Redação</strong><div style="font-size:12px;color:var(--muted)">Modelos e correções</div></div></div>
+          </div>
+        </div>
+
+        <div style="background:#fff;padding:14px;border-radius:12px;border:1px solid rgba(11,99,166,0.06);">
+          <h4 style="margin:0 0 8px">Por que escolher a Casa das Apostilas?</h4>
+          <ul style="margin:0;padding-left:18px;color:var(--muted)">
+            <li>Acesso ilimitado e sem custos</li>
+            <li>Materiais organizados por concurso e matéria</li>
+            <li>Atualizações periódicas</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <section id="como-funciona" style="margin-top:28px;background:rgba(255,255,255,0.6);padding:18px;border-radius:12px;border:1px solid rgba(11,99,166,0.04)">
+      <h3 style="margin-top:0">Como funciona</h3>
+      <ol style="color:var(--muted)">
+        <li>Você entra no nosso canal do Telegram clicando no botão.</li>
+        <li>Acesse as pastas por matéria ou concurso.</li>
+        <li>Baixe os arquivos que desejar — ilimitado e gratuito.</li>
+      </ol>
+    </section>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
